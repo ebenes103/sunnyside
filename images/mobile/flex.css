@@ -1,0 +1,293 @@
+/* .image1+.main{
+    margin: 0px;
+    padding: 0px;
+} */
+
+.image1{
+    background-image: url(../desktop/image-header.jpg);
+    height: 100vh;
+    width:100%;
+    background-position: bottom;
+    background-size: cover;
+
+}
+.nav{
+    display: flex;
+    padding-top: 30px;
+    }
+.left{
+    color: white;
+}
+.right{
+    display: flex;
+   align-content: flex-end;
+   justify-content: space-evenly;
+   margin-left: 1050px;
+   gap: 20px;
+   color: white;
+}
+.btn:hover{
+    border: 1px solid white;
+    border-radius: 180px;
+    background-color:white;
+    color: black;
+}
+
+.para1{
+    color: white;
+    text-align: center;
+    padding-top: 150px;
+    letter-spacing: 10px;
+    font-size: 20px;
+}
+
+img{
+    height: 90px;
+    width: 60px;
+    margin-left: 730px;
+    margin-top: 50px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+.main{
+    width: 100vw;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(3,90vh);
+}
+.cards{
+    height: 100%;
+    width: 100%;
+    border: 1px solid black;
+    box-sizing: border-box;
+    /* display: grid; */
+    /* padding: 0px 150px; */
+}
+.cards1{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding-left: 50px;
+    margin-right: 50px;
+    padding-top: 70px;
+    gap: 20px;
+
+
+}
+.cards2{
+    background-image: url(../desktop/image-transform.jpg);
+    height: 100%;
+    width: 100%;
+}
+.cards3{
+    background-image:url(../desktop/image-gallery-milkbottles.jpg);
+    height: 100%;
+    width: 100%;
+    background-color: aquamarine;
+    background-repeat: no-repeat;
+    background-size: cover;
+    object-fit: cover;
+}
+.cards4{
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items: start;
+    padding-left: 50px;
+    margin-right: 50px;
+    padding-top: 70px;
+    gap: 20px;
+}
+.cards a{
+    margin-left: 300px;
+    
+}
+.cards5{
+    background-image:url(../desktop/image-graphic-design.jpg);
+    width: 100%;
+    height: 90vh;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.cards5 h3{
+    text-align: center;
+    padding-top: 400px;
+}
+.cards5 p{
+    padding-left: 50px;
+    margin-right: 50px;
+    padding-top: 40px;
+}
+.cards6{
+    background-image:url(../desktop/image-photography.jpg) ;
+    height: 90vh;
+    width:100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.cards6 h3{
+    text-align: center;
+    padding-top: 400px;
+}
+.cards6 p{
+    padding-left: 50px;
+    margin-right: 50px;
+    padding-top: 40px;
+}
+
+.client h2{
+    margin-top: 1300px;
+    margin-left: 620px;
+    margin-bottom: 20px;
+}
+
+.main2{
+    width: 100vw;
+    /* height: 100vh; */
+    display: flex;
+    padding-top: 2px;
+    padding-bottom: 150px;
+}
+.card1,.card2,.card3{
+    height: 100%;
+    width: 100%;
+    /* border: 1px solid black; */
+    box-sizing: border-box; 
+    display: flex;
+    flex-direction: column;
+}
+
+.card1{
+    padding-top:140px;
+}
+.card1 img{
+    height:100px;
+    width: 100px;
+    border: 3px solid black;
+    border-radius: 50%;
+    margin-left: 170px;
+    object-fit: cover;
+}
+.card1 p{
+    margin-left: 10px;
+    margin-right: 10px;
+    padding-top: 20px;
+}
+.card1 h2,h6{
+    margin-left: 150px;
+    margin-right: 150px;
+   
+}
+.card1 h2{
+     padding-top: 60px;
+}
+
+
+.card2{
+        padding-top:140px;
+
+}
+.card2 img{
+    height:100px;
+    width: 100px;
+    border: 3px solid black;
+    border-radius: 50%;
+    margin-left: 170px;
+    object-fit: cover;
+}
+.card2 p{
+    margin-left: 30px;
+    margin-right: 30px;
+    padding-top: 20px;
+}
+.card2 h2,h6{
+     margin-left: 150px;
+    margin-right: 150px;
+}
+.card2 h2{
+     padding-top: 60px;
+
+}
+
+
+
+.card3{
+ padding-top:140px;
+}
+.card3  img{
+    height:100px;
+    width: 100px;
+    border: 3px solid black;
+    border-radius: 50%;
+    margin-left: 170px;
+    object-fit: cover;
+}
+.card3 p{
+     margin-left: 50px;
+    margin-right: 50px;
+    padding-top: 20px;
+}
+.card3 h2,h6{
+     margin-left: 150px;
+    margin-right: 150px;
+}
+.card3 h2{
+     padding-top: 60px;
+
+}
+
+
+.main3{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    /* padding-top: 2px; */
+    padding-bottom: 150px;
+}
+.cardss1,.cardss2,.cardss3,.cardss4{
+    height: 100%;
+    width: 100%;
+    border: 1px solid black;
+    box-sizing: border-box; 
+    display: flex;
+    flex-direction: column;
+}
+.cardss1{
+    background-image:url(../desktop/image-gallery-milkbottles.jpg) ;
+    height: 500px;
+    width:100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+}
+.cardss2{
+    background-image:url(../desktop/image-gallery-orange.jpg) ;
+    height: 500px;
+    width:100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    background-position: center;
+}
+.cardss3{
+    background-image:url(../desktop/image-gallery-cone.jpg) ;
+    height: 500px;
+    width: 100%;
+    background-size: cover;
+    background-repeat: no repeat;
+    display: flex;
+    background-position: center;
+}
+cardss4{
+   background-image: url(../desktop/image-gallery-sugarcubes.jpg);
+   height: 500px;
+   width: 100%;
+   background-size: cover;
+   background-repeat: no-repeat
+   disp
+}
